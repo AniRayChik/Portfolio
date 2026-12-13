@@ -6,13 +6,37 @@
     <title>HOMCO</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="body">
      <header class="header">
         <div class="header__content">
             <nav class="header__nav">
                 <img class="logo" src="images/logo.png" alt="">
+                <ul class="nav__list">
+                    <li class="active"><a href="#">HOME</a></li>
+                    <li><a href="#">ABOUT US</a></li>
+                    <li><a href="#">OUR SERVICES</a></li>
+                    <li><a href="#">OUR PROJECTS 
+                            <button class="dropdown-btn" type="button">
+                                <span class="arrow"></span>
+                            </button>
+                        </a>
+                    </li>
+                    <li><a href="#">PORTFOLIO</a></li>
+                    <li><a href="#">PAGES
+                            <button class="dropdown-btn" type="button">
+                                <span class="arrow"></span>
+                            </button>
+                        </a>
+                    </li>
+                </ul>
             </nav>
         </div>
+        <div class="header__burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
     </header>
+    <script src="scripts.js"></script>
 </body>
 </html>
