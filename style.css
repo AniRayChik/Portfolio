@@ -56,9 +56,15 @@ html {
 }
 
 .dropdown-btn {
-    background: none;
+    background: transparent;
     border: none;
+    padding: 0;
+    margin-left: 5px;
     cursor: pointer;
+}
+
+.dropdown-btn.active .arrow {
+    transform: rotate(225deg);
 }
 
 .arrow {
@@ -69,19 +75,14 @@ html {
     border-bottom: 3px solid white;
     transform: rotate(45deg);
     transition: transform 0.3s ease;
-    margin-left: 12px;
+    margin-left: 6px;
     margin-bottom: 4px;
 }
 
-.dropdown-btn.active .arrow {
-    transform: rotate(225deg);
-}
 
-.nav__list li {
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.nav__list li.current {
+    background-color: #808080;
+    padding: 44px 16px;
 }
 
 .header__burger {
