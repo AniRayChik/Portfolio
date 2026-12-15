@@ -9,6 +9,7 @@ html {
 
 .body {
     background-color: #959595;
+    height: 896px;
 }
 
 .header {
@@ -50,8 +51,8 @@ html {
     color: white;
     text-decoration: none;
     font-size: 14px;
-    font-weight: 500;
-    letter-spacing: 1px;
+    font-weight: 550;
+    letter-spacing: 1.5px;
     font-family: sans-serif;
 }
 
@@ -68,21 +69,13 @@ html {
 }
 
 .arrow {
-    display: inline-block;
+    display: block;
     width: 9px;
     height: 9px;
     border-right: 3px solid white;
     border-bottom: 3px solid white;
     transform: rotate(45deg);
     transition: transform 0.3s ease;
-    margin-left: 6px;
-    margin-bottom: 4px;
-}
-
-
-.nav__list li.current {
-    background-color: #808080;
-    padding: 44px 16px;
 }
 
 .header__burger {
@@ -101,7 +94,165 @@ html {
     background-color: white;
 }
 
-.nav__list .active {
+.nav__list .actived {
     background-color: #808080;
-    padding: 65px 25px;
+    padding: 60px 25px;
 }
+
+.head__title1 {
+    position: absolute;
+    top: 245px;
+    left: 120px;
+    font-size: 20px;
+    color: #757575;
+    font-weight: 900;
+    font-family: "Poppins", sans-serif;
+    width: 655px;
+}
+
+.head__title2 h1 {
+    position: relative;
+    top: 150px;
+    left: 120px;
+    font-size: 60px;
+    width: 655px;
+    font-weight: 900;
+    font-family: sans-serif;
+    color: #ffffff;
+    letter-spacing: 8px;
+}
+
+.head__title2 p {
+    position: relative;
+    top: 170px;
+    left: 120px;
+    width: 600px;
+    font-size: 16.2px;
+    font-family: "Poppins", sans-serif;
+    color: #ffffff;
+}
+
+.head__button {
+    background-color: #757575;
+    padding: 25px 64px;
+    position: relative;
+    left: 120px;
+    top: -270px;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 17px;
+    border: 0px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.head__button:hover {
+    opacity: 70%;
+}
+
+.head__button:active {
+    background-color: darkgray;
+    opacity: 80%;
+}
+
+.head__img {
+    position: relative;
+    width: 600px;
+    height: auto;
+    left: 850px;
+    top: -200px;
+}
+
+.white1 {
+    width: auto;
+    height: 1000px;
+    background-color: #ffffff;
+}
+
+.cards {
+    width: 85%;
+    display: flex;
+    margin: 0 auto;
+}
+
+.card {
+    flex: 1;
+    background: #191515;
+    color: white;
+    padding: 100px 40px;
+    position: relative;
+    top: -110px;
+}
+
+.card-gray {
+    background-color: #858585;
+}
+
+.buttoncard {
+    background-color: #191515;
+    color: #ffffff;
+    cursor: pointer;
+    border: 0px;
+    font-size: 70px;
+    height: 20px;
+    padding: 0px 10px;
+    transition: 0.15s;
+}
+
+.buttoncardgrey {
+    background-color: #858585;
+    color: #ffffff;
+    cursor: pointer;
+    border: 0px;
+    font-size: 70px;
+    height: 20px;
+    padding: 0px 10px;
+    transition: 0.15s;
+}
+
+.buttoncard:active {
+    color: black;
+}
+
+.buttoncardgrey:active {
+    color: black;
+}
+
+.card h1 {
+    position: relative;
+    font-size: 40px;
+    font-weight: 700;
+    font-family: "Poppins", sans-serif;
+    text-align: left;
+    top: -74px;
+}
+
+.card-gray h1 {
+    position: relative;
+    font-size: 40px;
+    font-weight: 700;
+    font-family: "Poppins", sans-serif;
+    text-align: left;
+    top: -74px;
+}
+
+.card p {
+    position: relative;
+    font-size: 22px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    top: -40px;
+    text-align: left; 
+}
+
+.card-gray p {
+    position: relative;
+    font-size: 22px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    top: -40px;
+    text-align: left; 
+}
+
+
